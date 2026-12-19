@@ -19,7 +19,7 @@ Atuo na interseção entre **gestão de produto, IA e engenharia de software**. 
 
 | Projeto | O que faz | Stack | Status |
 |---|---|---|---|
-| **[Web Push Campaign Platform](https://github.com/luiss-diass/web-push-campaign-platform)** | Web push self-hosted: captura de inscrições, segmentação, campanhas, automações por evento e métricas de entrega e engajamento, com modo demonstrativo de dados sintéticos | Node.js · Express · SQLite · React · Web Push (VAPID) | Publicado · v1.0.0 |
+| **[Web Push Campaign Platform](https://github.com/luiss-diass/web-push-campaign-platform)** | Web push self-hosted: captura de inscrições, segmentação, campanhas, automações por evento e métricas de entrega e engajamento, com modo demonstrativo de dados sintéticos · **[Demo ao vivo](https://pulse.mizartecnologia.com.br)** | Node.js · Express · SQLite · React · Web Push (VAPID) · Docker · Traefik | No ar · v1.1.0 |
 | **Widget de chat de atendimento** | Widget embutível para plataforma de atendimento, com tokens no servidor e push por conversa | Node.js · JS puro | Planejado |
 | **Dashboard de analytics de varejo** | Vendas por loja e dia, estoque crítico e curva ABC | Express · PostgreSQL · React | Planejado |
 | **Interface de chat com agente de IA** | UI de chat para agente de IA via webhook configurável, com KPIs de conversas | React · TypeScript | Planejado |

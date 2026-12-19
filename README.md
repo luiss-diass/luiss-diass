@@ -19,7 +19,7 @@ I work at the intersection of **product management, AI and software engineering*
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
-| **[Web Push Campaign Platform](https://github.com/luiss-diass/web-push-campaign-platform)** | Self-hosted web push: subscription capture, segmentation, campaigns, event-triggered automations and delivery/engagement analytics, with a synthetic demo mode | Node.js · Express · SQLite · React · Web Push (VAPID) | Published · v1.0.0 |
+| **[Web Push Campaign Platform](https://github.com/luiss-diass/web-push-campaign-platform)** | Self-hosted web push: subscription capture, segmentation, campaigns, event-triggered automations and delivery/engagement analytics, with a synthetic demo mode · **[Live demo](https://pulse.mizartecnologia.com.br)** | Node.js · Express · SQLite · React · Web Push (VAPID) · Docker · Traefik | Live · v1.1.0 |
 | **Embeddable support chat widget** | Drop-in chat widget for a helpdesk platform, with server-side tokens and push per conversation | Node.js · vanilla JS | Planned |
 | **Retail analytics dashboard** | Sales by store and day, critical stock and ABC analysis | Express · PostgreSQL · React | Planned |
 | **AI agent chat interface** | Chat UI for an AI agent behind a configurable webhook, plus conversation KPIs | React · TypeScript | Planned |
